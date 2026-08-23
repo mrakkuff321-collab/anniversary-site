@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 3rd Anniversary! ❤️</title>
+    <style>
+        body {
+            background-color: #ffe6e8;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            max-width: 400px;
+            margin: 20px;
+        }
+        h1 { color: #e63946; }
+        p { color: #555; line-height: 1.6; }
+        .btn {
+            background-color: #e63946;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+        .hidden-message {
+            display: none;
+            margin-top: 20px;
+            animation: fadeIn 2s;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Happy 3rd Anniversary! ❤️</h1>
+        <p>നമ്മുടെ മനോഹരമായ 3 വർഷങ്ങൾ... ✨</p>
+        
+        <button class="btn" onclick="showSurprise()">സർപ്രൈസ് കാണാൻ ഇവിടെ അമർത്തൂ 🎁</button>
+
+        <div id="surprise" class="hidden-message">
+            <p><strong>പ്രിയപ്പെട്ടവളേ,</strong></p>
+            <p>കഴിഞ്ഞ 3 വർഷമായി എന്റെ കൂടെയുള്ളതിന് നന്ദി. ഒരുമിച്ച് തമാശ പറഞ്ഞും തല്ലുകൂടിയും നമ്മൾ പിന്നിട്ട ഓരോ നിമിഷവും എനിക്ക് പ്രിയപ്പെട്ടതാണ്!</p>
+            <p>💖 Forever & Always 💖</p>
+        </div>
+    </div>
+
+    <script>
+        function showSurprise() {
+            document.getElementById('surprise').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
